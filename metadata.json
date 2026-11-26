@@ -1,0 +1,11 @@
+{
+  "name": "MeshDrop",
+  "description": "Local network & Wi-Fi device hub for instant file transfer, messaging, screen mirroring, voice calls, synced music, file sync, and per-device access control across Mac, PC, Android, and iPhone.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
